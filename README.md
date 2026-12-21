@@ -10,7 +10,9 @@ answers write straight into a preallocated output buffer — no per-line
 strings. The work lives in `phone.mjs`, imported by a one-line `main.ts`, so
 Node's type stripping at start-up stays minimal.
 
-Reads `/input/<id>.in`, writes `/output/<id>.out`.
+Reads `/input/<id>.in`, writes `/output/<id>.out`. Extensions are dropped,
+00/011 and trunk prefixes are resolved per the table, and any line the
+seven steps cannot turn into a number is answered INVALID.
 
 Run: `node main.ts`
 
