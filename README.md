@@ -1,0 +1,17 @@
+# Aica Phone Normalizer
+
+[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984.svg)](https://make.fun/c/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984) [![rank](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/yudi04cod/aica-phone-normalizer/rank.svg)](https://make.fun/c/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984) [![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/yudi04cod/aica-phone-normalizer/reward.svg)](https://make.fun/c/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984)
+
+Normalizes messy international phone numbers to E.164, or INVALID, by the
+competition's seven steps and table of 46 calling codes. One pass over the
+input bytes: a byte-class table drives the scan, digits collect in a reused
+typed array, the calling code resolves through a packed lookup table, and
+answers write straight into a preallocated output buffer — no per-line
+strings. The work lives in `phone.mjs`, imported by a one-line `main.ts`, so
+Node's type stripping at start-up stays minimal.
+
+Reads `/input/<id>.in`, writes `/output/<id>.out`.
+
+Run: `node main.ts`
+
+Referral code: 38m33ybw
